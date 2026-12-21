@@ -62,4 +62,3 @@ jobs:
             out/.config
             out/include/
             out/arch/arm64/include/
-            include-hidden-files: true
