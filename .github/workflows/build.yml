@@ -49,3 +49,15 @@ jobs:
         with:
           name: kernel-${{ matrix.target }}
           path: build/out/${{ matrix.target }}/*.zip
+
+      - name: Upload kernel build metadata (beyond2lte)
+        if: matrix.target == 'beyond2lte'
+        uses: actions/upload-artifact@v4
+        with:
+          name: kernel-metadata-beyond2lte
+          if-no-files-found: error
+          path: |
+            out/Module.symvers
+            out/.config
+            out/include/
+            out/arch/arm64/include/
