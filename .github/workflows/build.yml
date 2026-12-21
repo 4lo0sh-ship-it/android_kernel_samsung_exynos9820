@@ -55,6 +55,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: kernel-metadata-beyond2lte
+          include-hidden-files: true
           if-no-files-found: error
           path: |
             out/Module.symvers
